@@ -17,3 +17,4 @@ python kalkulator.py
 ## Kolaborasi
 
 Setiap pembaruan dicatat sebagai commit agar perubahan dapat ditinjau sebelum diintegrasikan.
+Tarik perubahan remote sebelum mulai bekerja agar branch lokal tetap mutakhir.
