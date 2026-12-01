@@ -12,4 +12,4 @@ python kalkulator.py
 
 ## Fitur
 
-- Penjumlahan, pengurangan, perkalian, dan pembagian
+- Penjumlahan, pengurangan, perkalian, pembagian, dan nilai maksimum
