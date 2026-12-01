@@ -1,3 +1,4 @@
+# Pemformatan dipisahkan agar logika hitung dapat dipakai ulang.
 from utilitas import format_hasil
 
 
@@ -7,4 +8,5 @@ def tambah(a, b):
 
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
+    # Teks keluaran disusun di antarmuka, bukan di fungsi hitung.
     print(format_hasil("+", 2, 3, tambah(2, 3)))
