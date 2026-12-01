@@ -1,5 +1,5 @@
 # Pemformatan dipisahkan agar logika hitung dapat dipakai ulang.
-from utilitas import format_hasil
+from utilitas import format_hasil, pangkat
 
 
 def tambah(a, b):
@@ -32,3 +32,4 @@ if __name__ == "__main__":
     print(format_hasil("x", 6, 7, kali(6, 7)))
     print(format_hasil(":", 8, 2, bagi(8, 2)))
     print(format_hasil("maks", -3, 5, maksimum(-3, 5)))
+    print(format_hasil("^", 2, 10, pangkat(2, 10)))

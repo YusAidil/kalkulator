@@ -12,4 +12,4 @@ python kalkulator.py
 
 ## Fitur
 
-- Operasi yang tersedia: tambah, kurang, kali, bagi, dan maksimum.
+- Operasi yang tersedia: tambah, kurang, kali, bagi, pangkat, dan maksimum.
