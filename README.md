@@ -1,4 +1,4 @@
-# Kalkulator Sederhana
+# Kalkulator Aritmatika
 
 Proyek latihan praktikum Git.
 
