@@ -9,3 +9,7 @@ Dibuat oleh: YusAidil
 ```powershell
 python kalkulator.py
 ```
+
+## Fitur
+
+- Penjumlahan dan pengurangan
