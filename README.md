@@ -1,6 +1,6 @@
 # Kalkulator Aritmatika dan Operasi
 
-Proyek ini digunakan untuk mempraktikkan kolaborasi melalui GitHub dan sinkronisasi perubahan.
+Proyek ini menjadi ruang latihan kolaborasi melalui GitHub serta sinkronisasi perubahan dan commit.
 
 Dibuat oleh: YusAidil
 
