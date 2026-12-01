@@ -12,7 +12,8 @@ python kalkulator.py
 
 ## Fitur
 
-- Operasi yang tersedia: tambah, kurang, kali, bagi, pangkat, dan maksimum.
+- Operasi yang tersedia: tambah, kurang, kali, bagi, pangkat, maksimum, modulus, dan akar.
+- Pembagian dengan nol, modulus dengan nol, dan akar bilangan negatif menampilkan pesan kesalahan.
 
 ## Kolaborasi
 
