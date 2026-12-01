@@ -13,7 +13,7 @@ python kalkulator.py
 ## Fitur
 
 - Operasi yang tersedia: tambah, kurang, kali, bagi, pangkat, maksimum, modulus, dan akar.
-- Pembagian dengan nol, modulus dengan nol, dan akar bilangan negatif menampilkan pesan kesalahan.
+- Pesan validasi: "Error: pembagian dengan nol", "Error: modulus dengan nol", dan "Error: akar bilangan negatif".
 
 ## Kolaborasi
 
