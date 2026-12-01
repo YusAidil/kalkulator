@@ -1,5 +1,9 @@
 # Changelog
 
+## Praktikum 6
+
+- Mempraktikkan sinkronisasi branch dengan rebase.
+
 ## Praktikum 2
 
 - Menambahkan petunjuk menjalankan kalkulator.
