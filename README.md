@@ -13,3 +13,7 @@ python kalkulator.py
 ## Fitur
 
 - Operasi yang tersedia: tambah, kurang, kali, bagi, pangkat, dan maksimum.
+
+## Kolaborasi
+
+Setiap pembaruan dicatat sebagai commit agar perubahan dapat ditinjau sebelum diintegrasikan.
