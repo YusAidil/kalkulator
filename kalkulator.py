@@ -25,7 +25,7 @@ def maksimum(a, b):
 
 
 if __name__ == "__main__":
-    print("Kalkulator Sederhana")
+    print("Kalkulator Aritmatika")
     # Teks keluaran disusun di antarmuka, bukan di fungsi hitung.
     print(format_hasil("+", 2, 3, tambah(2, 3)))
     print(format_hasil("-", 7, 4, kurang(7, 4)))
