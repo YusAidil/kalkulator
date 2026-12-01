@@ -1,6 +1,6 @@
 # Kalkulator Aritmatika dan Operasi
 
-Proyek latihan kolaborasi Git dan GitHub.
+Proyek kalkulator ini dikelola bersama melalui GitHub.
 
 Dibuat oleh: YusAidil
 
