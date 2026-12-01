@@ -1,4 +1,4 @@
-# Kalkulator Sederhana
+# Kalkulator Operasi
 
 Proyek latihan praktikum Git.
 
